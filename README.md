@@ -9,7 +9,7 @@
 Пинг, трассировка, сканер подсети, порты, DNS, сертификаты, WHOIS<br>
 и ещё два десятка утилит, которые обычно живут в терминале и пяти вкладках браузера.
 
-[![Скачать для Mac](https://img.shields.io/badge/Скачать_для_Mac-0.2.0-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/and-ray-m/Netwright.app/releases/latest)
+[![Скачать для Mac](https://img.shields.io/github/v/release/and-ray-m/Netwright.app?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&color=111111&style=for-the-badge&logo=apple&logoColor=white)](https://github.com/and-ray-m/Netwright.app/releases/latest)
 &nbsp;
 [![Поддержать проект](https://img.shields.io/badge/Поддержать_проект-чаевые-555555?style=for-the-badge)](https://pay.cloudtips.ru/p/e53d5304)
 
